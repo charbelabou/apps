@@ -7,7 +7,7 @@ One link to all my apps, with their App Store and Google Play pages.
 | App | App Store | Google Play |
 |---|---|---|
 | Kezbe Bayda, a bluffing trivia party game | [App Store](https://apps.apple.com/app/id6816085585) | [Google Play](https://play.google.com/store/apps/details?id=com.kezbebayda.app) |
-| Massela, Lebanese charades | [App Store](https://apps.apple.com/app/id6757847836) | coming soon |
+| Massela, Lebanese charades | [App Store](https://apps.apple.com/app/id6757847836) | [Google Play](https://play.google.com/store/apps/details?id=com.charbelaboukhalil.massela) |
 
 ## How it's built
 
@@ -25,7 +25,7 @@ compliant, download the badges from Apple's and Google's marketing resources (ac
 
 ## Common edits
 
-- **Massela on Google Play goes live:** in the Massela card, replace `<span class="btn soon">…</span>` with a copy of the
-  Kezbe Bayda Google Play `<a class="btn" href="…">` and the new `play.google.com` link.
+- **An app is not on a store yet:** use `<span class="btn soon">…Coming soon</span>` in place of its `<a class="btn">`
+  (the `.soon` style is in the `<style>` block); swap it for a link once the listing is live.
 - **New app:** copy one `<section class="card …">` block, give it a colour class in the `<style>` block, and put a
   256×256 icon in `icons/`.
